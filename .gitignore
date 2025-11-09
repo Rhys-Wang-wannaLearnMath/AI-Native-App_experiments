@@ -1,0 +1,15 @@
+.venv
+__pycache__/
+logs/
+.vscode/
+zzz*/
+docs/
+
+# Ignore all directories ending with "三版本对比"
+*三版本对比/
+
+# test_results/ 目录下除了 README.md 和 .py 文件外都忽略
+test_results/
+
+
+.DS_Store
